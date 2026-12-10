@@ -3,39 +3,49 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MXPLA Studios</title>
+<title>MXPLA Studios – Outback Gas Station Simulator</title>
+<meta name="description" content="Outback Gas Station Simulator: run a dusty roadhouse in the Australian outback. A game by MXPLA Studios, made in Munich. Coming to Android.">
 <link rel="icon" type="image/png" href="icon.png">
-<style>
-/* fonts are self-hosted (no request to Google) */
-@font-face{font-family:Inter;font-style:normal;font-weight:400;font-display:swap;src:url(fonts/inter-latin-400-normal.woff2) format("woff2")}
-@font-face{font-family:Inter;font-style:normal;font-weight:600;font-display:swap;src:url(fonts/inter-latin-600-normal.woff2) format("woff2")}
-@font-face{font-family:"Source Serif 4";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/source-serif-4-latin-400-normal.woff2) format("woff2")}
-@font-face{font-family:"Source Serif 4";font-style:normal;font-weight:600;font-display:swap;src:url(fonts/source-serif-4-latin-600-normal.woff2) format("woff2")}
-:root{color-scheme:light dark;--bg:light-dark(#fbf7f1,#151210);--ink:light-dark(#1d1915,#ede6dc);--muted:light-dark(#655d53,#a9a094);--accent:light-dark(#b8571b,#e58a4c);--card:light-dark(#ffffff,#1e1a17);--line:light-dark(#e6ded2,#2f2a25)}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif}
-main{max-width:44rem;margin:0 auto;padding:clamp(40px,8vw,96px) max(5vw,18px) 64px}
-h1{font:600 clamp(34px,6vw,52px)/1.05 "Source Serif 4",Georgia,serif;margin:0 0 8px}
-.lead{color:var(--muted);margin:0 0 40px}
-.game{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px 24px}
-.game img{width:96px;height:96px;border-radius:22px;float:right;margin:0 0 12px 16px}
-.game h2{font:600 24px/1.2 "Source Serif 4",Georgia,serif;margin:0 0 6px}
-.game p{margin:0 0 14px}
-a{color:var(--accent);text-underline-offset:2px}
-footer{color:var(--muted);font-size:14px;margin-top:48px}
-</style>
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
+<header class="bar"><div class="wrap">
+<a class="studio" href="index.html">MXPLA Studios</a>
+<nav><a href="privacy.html">Privacy</a><a href="impressum.html">Impressum</a></nav>
+</div></header>
+
+<div class="hero">
+<img src="img/hero.jpg" width="1920" height="1080" alt="The station in the game: cars at the yellow pumps under the canopy, the Outback General Store behind it and red cliffs on the horizon.">
+<h1 class="title"><b>Outback</b><span>Gas Station Simulator</span><em>Rebuild it. Run it. Own it.</em></h1>
+</div>
+<div class="fascia"></div>
+
 <main>
-<h1>MXPLA Studios</h1>
-<p class="lead">Small independent games, made in Munich.</p>
-<section class="game">
-<img src="icon.png" alt="Outback Gas Station Simulator icon">
-<h2>Outback Gas Station Simulator</h2>
-<p>Run a dusty roadhouse in the Australian outback: pump fuel, stock the shop, keep the restrooms clean and grow your station one upgrade at a time. Coming to Android.</p>
-<p><a href="privacy.html">Privacy Policy</a> · <a href="datenschutz.html">Datenschutzerklärung</a></p>
+<section class="about wrap">
+<div>
+<h2>Run a dusty roadhouse in the Australian outback</h2>
+<p>Pump fuel, stock the shop, keep the restrooms clean and grow your station one upgrade at a time. You start with a single pump and a boarded-up shop, and you do the work yourself until you can afford to hire help.</p>
+<p class="status">Coming to Android.</p>
+<p>Small independent games, made in Munich.</p>
+</div>
+<img src="icon.png" width="256" height="256" alt="Outback Gas Station Simulator app icon">
 </section>
-<footer>Contact: <a href="mailto:mxpla.studios@gmail.com">mxpla.studios@gmail.com</a> · <a href="impressum.html">Impressum</a></footer>
+
+<section class="shots wrap">
+<h2>A day at the station</h2>
+<div class="grid">
+<figure><img src="img/rarecar.jpg" width="1280" height="720" loading="lazy" alt="A white supercar parked at a pump in front of the shop."><figcaption><strong>Rare cars pay double.</strong> Most customers drive vans and utes. Now and then something faster pulls in.</figcaption></figure>
+<figure><img src="img/fill.jpg" width="1280" height="720" loading="lazy" alt="The fuel gauge on PERFECT next to a receipt with the fuel sale and tip."><figcaption><strong>Stop the pump on the mark.</strong> A perfect fill earns the biggest tip.</figcaption></figure>
+<figure><img src="img/till.jpg" width="1280" height="720" loading="lazy" alt="The till with customers queuing and a drawer of Australian notes and coins."><figcaption><strong>Work the till yourself.</strong> Take the cash and count out the right change.</figcaption></figure>
+<figure><img src="img/carwash.jpg" width="1280" height="720" loading="lazy" alt="A car covered in foam in the car wash bay, with the hoses and sponge on the wall."><figcaption><strong>Wash cars by hand.</strong> Rinse, foam, scrub, dry and wax in your own wash bay.</figcaption></figure>
+<figure><img src="img/coffee.jpg" width="1280" height="720" loading="lazy" alt="The coffee machine on the shop counter under a chalk menu board."><figcaption><strong>Make the coffee.</strong> Pull the shot and steam the milk on the shop's machine.</figcaption></figure>
+</div>
+</section>
 </main>
+
+<footer class="foot"><div class="wrap">
+<p>Contact: <a href="mailto:mxpla.studios@gmail.com">mxpla.studios@gmail.com</a></p>
+<ul><li><a href="privacy.html">Privacy Policy</a></li><li><a href="datenschutz.html" lang="de">Datenschutzerklärung</a></li><li><a href="impressum.html">Impressum</a></li></ul>
+</div></footer>
 </body>
 </html>
